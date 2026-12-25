@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <defs>
+    <linearGradient id="gDocker" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#23F7DD"/>
+    </linearGradient>
+  </defs>
+  <polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5" stroke="url(#gDocker)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M4 7.5L12 12L20 7.5M12 12V21" stroke="#38BDF8" stroke-width="1.35" stroke-linejoin="round"/>
+  <polygon points="12,6.2 15.8,8.3 12,10.4 8.2,8.3" fill="#23F7DD" fill-opacity="0.28" stroke="#23F7DD" stroke-width="1"/>
+</svg>
